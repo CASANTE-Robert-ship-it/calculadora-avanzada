@@ -1,0 +1,7 @@
+import streamlit
+import sympy
+import numpy
+import matplotlib
+import plotly
+
+print("Todo correcto")
